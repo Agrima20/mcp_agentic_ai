@@ -1,0 +1,22 @@
+# Core
+langchain
+langchain-groq
+langchain-mcp-adapters
+langgraph
+
+# MCP
+fastmcp
+mcp
+
+# UI
+streamlit
+
+# Tools
+requests
+duckduckgo-search
+
+# Environment
+python-dotenv
+
+# Math (built-in but explicit)
+numpy
